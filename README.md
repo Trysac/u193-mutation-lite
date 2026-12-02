@@ -34,7 +34,7 @@ for m in mutants:
 - **Report**: Summary of outcomes (`killed`, `survived`, `timeout`, `error`).
 - **MutationError**: Raised for `syntax_error`, `too_many_mutants`, or `invalid_option`.
 
-## Why not <best-known alternative>?
+## Why not an existing alternative?
 
 Unlike `mutmut`, `mutation-lite` is designed specifically as an embeddable library. It supports an injected runner interface, produces stable mutant IDs (deterministic based on `(line, col, operator, index)`), and handles UTF-8 source edits without external configuration.
 
