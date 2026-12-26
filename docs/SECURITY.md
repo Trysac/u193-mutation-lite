@@ -7,7 +7,7 @@
 ### Defended
 
 - **Untrusted Input**: The library relies on `ast.parse`. It does not use `eval()` or `exec()` on strings. Syntax errors are caught and raised as `MutationError('syntax_error', ...)`, ensuring bad code does not execute.
-- **Supply Chain**: The project has zero runtime dependencies. Dependabot is enabled for weekly updates, and CI workflows are pinned to major versions with minimal permissions.
+- **Supply Chain**: The project has zero runtime dependencies. CI workflows are pinned to major versions with minimal permissions.
 - **Leaked Secrets**: `gitleaks` is integrated into local gates and CI. `.env` files are ignored by git.
 
 ### Not Defended
